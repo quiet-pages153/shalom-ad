@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://dj-shalom.com/</loc><lastmod>2026-12-11</lastmod><priority>1.0</priority></url>
-  <url><loc>https://dj-shalom.com/works.html</loc><lastmod>2026-12-11</lastmod><priority>0.8</priority></url>
-  <url><loc>https://dj-shalom.com/type17.html</loc></url>
+  <url><loc>https://dj-shalom.com/</loc><lastmod>2026-12-21</lastmod><priority>1.0</priority></url>
+  <url><loc>https://dj-shalom.com/works.html</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://dj-shalom.com/channel.html</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://dj-shalom.com/halo.html</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://dj-shalom.com/flex.html</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://dj-shalom.com/line.html</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://dj-shalom.com/window.html</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://dj-shalom.com/indoor.html</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
 </urlset>
